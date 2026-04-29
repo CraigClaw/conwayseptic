@@ -15,44 +15,153 @@
   <meta name="theme-color" content="#1f5a43">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.conwaysepticpros.com/#organization",
-        "name": "Conway Septic Pros",
-        "url": "https://www.conwaysepticpros.com/",
-        "logo": "https://www.conwaysepticpros.com/assets/favicon.svg",
-        "description": "Independent septic service request website for Conway and Faulkner County."
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.conwaysepticpros.com/#organization",
+      "name": "Conway Septic Pros",
+      "url": "https://www.conwaysepticpros.com/",
+      "logo": "https://www.conwaysepticpros.com/assets/favicon.svg",
+      "description": "Independent septic service request website for Conway and Faulkner County."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.conwaysepticpros.com/#website",
+      "name": "Conway Septic Pros",
+      "url": "https://www.conwaysepticpros.com/",
+      "publisher": {
+        "@id": "https://www.conwaysepticpros.com/#organization"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.conwaysepticpros.com/#website",
-        "name": "Conway Septic Pros",
-        "url": "https://www.conwaysepticpros.com/",
-        "publisher": {"@id": "https://www.conwaysepticpros.com/#organization"},
-        "inLanguage": "en-US"
-      },
-      {
-        "@type": "Service",
-        "name": "Septic service request routing in Conway AR",
-        "serviceType": "Septic pumping, septic repair, emergency septic service, and septic inspection request routing",
-        "provider": {"@id": "https://www.conwaysepticpros.com/#organization"},
-        "image": "https://www.conwaysepticpros.com/assets/septic-truck-home.jpg",
-        "areaServed": [
-          {"@type": "City", "name": "Conway", "addressRegion": "AR"},
-          {"@type": "AdministrativeArea", "name": "Faulkner County", "addressRegion": "AR"},
-          {"@type": "City", "name": "Greenbrier", "addressRegion": "AR"},
-          {"@type": "City", "name": "Vilonia", "addressRegion": "AR"},
-          {"@type": "City", "name": "Mayflower", "addressRegion": "AR"},
-          {"@type": "City", "name": "Wooster", "addressRegion": "AR"}
-        ]
+      "inLanguage": "en-US",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.conwaysepticpros.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Service",
+      "name": "Septic service request routing in Conway AR",
+      "serviceType": "Septic pumping, septic repair, emergency septic service, and septic inspection request routing",
+      "provider": {
+        "@id": "https://www.conwaysepticpros.com/#organization"
+      },
+      "image": "https://www.conwaysepticpros.com/assets/septic-truck-home.jpg",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Conway",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Faulkner County",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Greenbrier",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Vilonia",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Mayflower",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Wooster",
+          "addressRegion": "AR"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.conwaysepticpros.com/#localbusiness",
+      "name": "Conway Septic Pros",
+      "description": "Septic tank pumping, emergency septic service, septic repair, and septic inspection request routing for Conway, Arkansas and Faulkner County.",
+      "url": "https://www.conwaysepticpros.com/",
+      "telephone": "(501) 555-0187",
+      "image": "https://www.conwaysepticpros.com/assets/septic-truck-home.jpg",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Conway",
+        "addressLocality": "Conway",
+        "addressRegion": "AR",
+        "postalCode": "72034",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.0887,
+        "longitude": -92.4423
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Conway",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Faulkner County",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Greenbrier",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Vilonia",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Mayflower",
+          "addressRegion": "AR"
+        },
+        {
+          "@type": "City",
+          "name": "Wooster",
+          "addressRegion": "AR"
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "07:00",
+        "closes": "19:00"
+      },
+      "serviceType": [
+        "Septic Tank Pumping",
+        "Emergency Septic Service",
+        "Septic Repair",
+        "Septic Inspection",
+        "Drain Field Repair"
+      ]
+    }
+  ]
+}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -463,18 +572,24 @@
         <a href="/service-areas/mayflower-ar.html">Mayflower</a>
         <a href="/service-areas/wooster-ar.html">Wooster</a>
       </div>
-      <div>
-        <h2>Guides</h2>
+      <div class="nap-block">
+        <h2>Contact</h2>
+        <address itemscope itemtype="https://schema.org/LocalBusiness">
+          <strong itemprop="name">Conway Septic Pros</strong><br>
+          <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+            <span itemprop="addressLocality">Conway</span>, <span itemprop="addressRegion">AR</span> <span itemprop="postalCode">72034</span>
+          </span><br>
+          <a href="tel:+15015550187" itemprop="telephone">(501) 555-0187</a><br>
+          <span itemprop="openingHours" content="Mo-Sa 07:00-19:00">Mon–Sat 7 AM – 7 PM</span>
+        </address>
+        <h2 style="margin-top:1rem">Guides</h2>
         <a href="/septic-pumping-cost-conway-ar.html">Pumping Cost</a>
         <a href="/septic-backup-causes-conway-ar.html">Backup Causes</a>
-        <a href="/drain-field-warning-signs-conway-ar.html">Drain Field Signs</a>
-        <a href="/septic-inspection-home-buying-conway-ar.html">Buying A Home</a>
         <a href="/about.html">About</a>
         <a href="/how-it-works.html">How It Works</a>
         <a href="/contact.html">Contact</a>
         <a href="/privacy-policy.html">Privacy</a>
         <a href="/terms-of-service.html">Terms</a>
-        <a href="tel:+15015550187">(501) 555-0187</a>
       </div>
     </div>
     <div class="container legal">

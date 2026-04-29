@@ -953,3 +953,11 @@ textarea {
     display: grid;
   }
 }
+
+.nap-block address { font-style: normal; line-height: 1.7; }
+.nap-block a[href^="tel:"] { font-weight: 700; font-size: 1.1em; }
+
+.map-section { background: var(--surface, #f8f9fa); }
+.map-section iframe { margin-top: 1rem; }
+.map-section h2 { margin-bottom: 0.25rem; }
+.map-section p { margin-bottom: 0; color: var(--muted, #666); }
